@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/emkin/OneDrive/**)",
+      "Read(//c/Users/emkin/**)",
+      "WebSearch",
+      "WebFetch(domain:docs.expo.dev)",
+      "WebFetch(domain:developer.ebay.com)",
+      "WebFetch(domain:cloudinary.com)",
+      "WebFetch(domain:supabase.com)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:apitut.com)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\emkin\\OneDrive\\Carson's Project\\docs\\superpowers"
+    ]
+  }
+}
