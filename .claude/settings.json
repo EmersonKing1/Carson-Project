@@ -9,7 +9,13 @@
       "WebFetch(domain:cloudinary.com)",
       "WebFetch(domain:supabase.com)",
       "WebFetch(domain:github.com)",
-      "WebFetch(domain:apitut.com)"
+      "WebFetch(domain:apitut.com)",
+      "Bash(npx create-expo-app@latest flipiq-mobile --template tabs)",
+      "Bash(npx expo:*)",
+      "Bash(npm install:*)",
+      "Bash(CI=1 timeout 20 npx expo start)",
+      "Bash(npx create-next-app@latest flipiq-api --ts --eslint --app --no-tailwind --no-src-dir --import-alias=\"@/*\" --turbopack --yes)",
+      "Bash(timeout 30 npm run dev)"
     ],
     "additionalDirectories": [
       "c:\\Users\\emkin\\OneDrive\\Carson's Project\\docs\\superpowers"
