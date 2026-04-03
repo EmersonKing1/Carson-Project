@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "FlipIQ",
+    "slug": "flipiq",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "flipiq",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.flipiq.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "FlipIQ needs camera access to photograph items for listing",
+        "NSPhotoLibraryUsageDescription": "FlipIQ needs photo library access to select items for listing"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.flipiq.app",
+      "permissions": ["android.permission.CAMERA"]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "FlipIQ needs photo library access to select items for listing",
+          "cameraPermission": "FlipIQ needs camera access to photograph items for listing"
+        }
+      ],
+      "expo-secure-store"
+    ]
+  }
+}
